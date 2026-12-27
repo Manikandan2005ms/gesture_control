@@ -47,7 +47,7 @@ python main.py
 
 1. Clone the repository:
    ```
-   git clone <repository-url>
+   git clone https://github.com/Manikandan2005ms/gesture_control.git
    ```
 
 2. Navigate to the project directory:
@@ -68,13 +68,3 @@ python main.py
 ```
 
 Ensure that your camera is accessible and properly configured to capture gestures.
-
-
-## License
-
-If you'd like, I can:
-- Write your full `README.md` and push it for you
-- Generate sample screenshots for uploading
-- Help with adding a license or GitHub topics/tags
-
-Would you like help with any of these?
